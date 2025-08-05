@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Says</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Say What Simon Says</h1>
+    <section id = "game">
+        <div class = "buttonHeader">
+            <button id = "hard-button"> Hard Mode</button>
+            <button id = "easy-button"> Easy Mode</button>
+            <button id = "reset-button" onclick = location.reload()> Reset </button>
+        </div>
+        <div class="pie-container">
+            <button class="slice" id = "red"></button>
+            <button class="slice" id = "blue"></button>
+            <button class="slice" id = "green"></button>
+            <button class="slice" id = "yellow"></button>
+        </div>
+    </section>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="gameTwo.js"></script>   
+</body>
+</html>
